@@ -1,4 +1,4 @@
-Welcome to the csa-wp-plugin wiki!
+Welcome to the open-CSA WordPress Plugin wiki!
 
 # Intro
 
