@@ -7,8 +7,8 @@ Open-CSA WordPress Plugin (open-csa-wp) has been designed and implemented in ord
 
 Open-csa-wp is based on WordPress platform to provide the basic functionality of a website and extends it to provide the functionality required to manage CSA Teams' orders.
 
-<a name="software_stack" /a>
-# Software Stack
+<a name="software_stack" /a> 
+# Software Stack 
 
 * wordpress platform
 * HTML
@@ -19,16 +19,18 @@ Open-csa-wp is based on WordPress platform to provide the basic functionality of
     * DataTables
     * Jeditable
     * clueTip
-<right><a href="#home">Home</a></right>
 
+<a name="roadmap" /a> 
 # Roadmap
 
 Our initial roadmap can be found <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/CSA-WP-Plugin_report_of_D1_and_D2.pdf"> here </a> (in Greek).
 
+<a name="tutorial" /a> 
 # Tutorial
 
 If you participate in some CSA Team and you want to know how to install, use, and take advantage of the functionality provided by open-csa-wp, then read our <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/open_csa_wp_plugin_tutorial.pdf">first tutorial</a>.
 
+<a name="licence" /a> 
 # Licence
 
 Open-csa-wp is free software: you can redistribute it and/or modify
