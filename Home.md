@@ -1,3 +1,4 @@
+<a name="home"/>
 Welcome to the open-CSA WordPress Plugin wiki!
 
 # Intro
@@ -18,6 +19,7 @@ Open-csa-wp is based on WordPress platform to provide the basic functionality of
     * DataTables
     * Jeditable
     * clueTip
+<right><a href="#home">Home</a></right>
 
 # Roadmap
 
