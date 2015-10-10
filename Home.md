@@ -6,7 +6,8 @@ Open-CSA WordPress Plugin (open-csa-wp) has been designed and implemented in ord
 
 Open-csa-wp is based on WordPress platform to provide the basic functionality of a website and extends it to provide the functionality required to manage CSA Teams' orders.
 
-<a name="software_stack"># Software Stack </a>
+<a name="software_stack" /a>
+# Software Stack
 
 * wordpress platform
 * HTML
