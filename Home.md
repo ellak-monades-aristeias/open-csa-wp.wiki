@@ -25,3 +25,18 @@ Our initial roadmap can be found <a href="https://github.com/ellak-monades-arist
 # Tutorial
 
 If you participate in some CSA Team and you want to know how to install, use, and take advantage of the functionality provided by open-csa-wp, then read our <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/open_csa_wp_plugin_tutorial.pdf">first tutorial</a>.
+
+# Licence
+
+Open-csa-wp is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 2 of the License, or
+any later version.
+ 
+Open-csa-wp is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+ 
+You should have received a copy of the GNU General Public License
+along with Open-csa-wp. If not, see https://www.gnu.org/licenses/gpl-2.0.html.
