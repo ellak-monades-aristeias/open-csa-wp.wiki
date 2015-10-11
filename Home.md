@@ -24,12 +24,12 @@ Open-csa-wp is based on WordPress platform to provide the basic functionality of
 <a name="roadmap" /a> 
 # Roadmap
 
-Our initial roadmap can be found <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/CSA-WP-Plugin_report_of_D1_and_D2.pdf"> here </a> (in Greek).
+Our initial roadmap can be found <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/documents/CSA-WP-Plugin_report_of_D1_and_D2.pdf"> here </a> (in Greek).
 
 <a name="tutorial" /a> 
 # Tutorial
 
-If you participate in some CSA Team and you want to know how to install, use, and take advantage of the functionality provided by open-csa-wp, then read our <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/open_csa_wp_plugin_tutorial.pdf">first tutorial</a>.
+If you participate in some CSA Team and you want to know how to install, use, and take advantage of the functionality provided by open-csa-wp, then read our <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/documents/open_csa_wp_plugin_tutorial.pdf">first tutorial</a>.
 
 <a name="licence" /a> 
 # Licence
