@@ -21,10 +21,10 @@ Open-csa-wp is based on WordPress platform to provide the basic functionality of
     * Jeditable
     * clueTip
 
-<a name="roadmap" /a> 
-# Roadmap
+<a name="documentation" /a> 
+# Documentation
 
-Our initial roadmap can be found <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/documents/CSA-WP-Plugin_report_of_D1_and_D2.pdf"> here </a> (in Greek).
+Our documentation can be found <a href="https://github.com/ellak-monades-aristeias/csa-wp-plugin/blob/master/documents/CSA-WP-Plugin_report_of_D1_and_D2.pdf"> here </a> (in Greek).
 
 <a name="tutorial" /a> 
 # Tutorial
